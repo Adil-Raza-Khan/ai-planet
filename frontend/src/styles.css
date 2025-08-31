@@ -1,0 +1,9 @@
+body,html,#root{height:100%;margin:0;font-family:Arial}
+.app-root{display:flex;height:100vh}
+.sidebar{width:220px;padding:12px;border-right:1px solid #ddd}
+.canvas{flex:1}
+.controls{position:fixed;right:20px;bottom:20px}
+.chat-modal{position:fixed;right:20px;bottom:80px;width:360px;height:480px;background:#fff;border:1px solid #ccc;display:flex;flex-direction:column}
+.chat-body{flex:1;padding:8px;overflow:auto}
+.user{align-self:flex-end;background:#e0ffe0;padding:6px;margin:4px;border-radius:6px}
+.bot{align-self:flex-start;background:#f0f0f0;padding:6px;margin:4px;border-radius:6px}
